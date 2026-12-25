@@ -11,6 +11,6 @@ A living coral reef as your screen saver, for Windows and Linux. Free, with no a
 
 It needs a graphics card or built-in graphics with a Vulkan driver.
 
-The fish are made from photos of real, living fish, and the corals from 3D scans of real ones. All of it is free to use; see [CREDITS.md](CREDITS.md).
+The fish are made from photos of real, living fish, and the corals from 3D scans of real ones. All of it is free to use, and two of the photos ask for credit; see [CREDITS.md](CREDITS.md).
 
 More free apps: https://games.kb3dprints.com/#apps
